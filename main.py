@@ -49,6 +49,11 @@ def main():
         updatable.update(dt)
 
         for asteriod in asteroids:
+            for shot in shots:
+                if asteriod.collides_with(shot):
+                    log_event("asteroid_shot")
+                    shot.kill()
+                    asteriod.split()
             if asteriod.collides_with(player):
                 log_event("player_hit")
                 print("Game over!")
