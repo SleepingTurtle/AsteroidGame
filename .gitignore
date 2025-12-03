@@ -15,3 +15,6 @@ wheels/
 # log file
 game_state.jsonl
 game_events.jsonl
+
+# vscode
+.vscode
